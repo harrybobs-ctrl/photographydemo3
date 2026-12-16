@@ -1,0 +1,169 @@
+/* ==========================================================
+   responsive.css — breakpoints tested at 320 → 1920px
+   ========================================================== */
+
+/* Large desktops (1920) */
+@media (min-width: 1600px) {
+  :root { --wrap: 1400px; }
+  body { font-size: 17px; }
+}
+
+/* Laptops 1280–1366: tighten nav */
+@media (max-width: 1599px) {
+  .nav-list > li > a, .drop-btn { padding: 0 9px; font-size: 12.5px; letter-spacing: .06em; }
+  .nav-list > li > a::after, .drop-btn::after { left: 9px; right: 9px; }
+  .site-header .wrap { gap: 16px; }
+  .brand-name { font-size: 18px; }
+  .header-cta { padding: 0; width: 46px; justify-content: center; border-radius: 50%; }
+  .header-cta span { display: none; }
+}
+@media (min-width: 641px) and (max-width: 1366px) {
+  .fab a, .fab button { width: 52px; min-height: 52px; padding: 0; }
+  .fab span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}
+
+/* Collapse the menu into a drawer below 1181px */
+@media (max-width: 1180px) {
+  .nav-toggle { display: inline-flex; }
+  .header-cta { margin-left: auto; padding: 0 18px; width: auto; border-radius: 999px; }
+  .header-cta span { display: inline; }
+  .site-nav {
+    position: fixed; top: 0; right: 0; bottom: 0; z-index: 210;
+    width: min(360px, 88vw); margin: 0; background: #fff;
+    clip-path: inset(0 0 0 100%); transition: clip-path .3s ease, visibility .3s;
+    visibility: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch;
+    padding: env(safe-area-inset-top, 0px) var(--safe-r) calc(24px + var(--safe-b)) 0;
+    display: flex; flex-direction: column;
+  }
+  .site-nav.open { clip-path: inset(0 0 0 -80px); visibility: visible; box-shadow: -20px 0 60px rgba(0, 0, 0, .25); }
+  .nav-scrim { display: block; position: fixed; inset: 0; z-index: 99; background: rgba(0, 0, 0, .45); opacity: 0; visibility: hidden; transition: .3s; }
+  .nav-open .nav-scrim { opacity: 1; visibility: visible; }
+  .nav-drawer-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--line); font-family: var(--serif); font-weight: 700; color: var(--ink); gap: 12px; }
+  .nav-drawer-head span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .nav-close { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: #fff; font-size: 22px; cursor: pointer; flex: none; }
+  .nav-list { flex-direction: column; align-items: stretch; gap: 0; padding: 8px 0; }
+  .nav-list > li > a, .drop-btn { width: 100%; justify-content: space-between; min-height: 52px; padding: 0 22px; font-size: 14px; border-bottom: 1px solid #f0f0f0; }
+  .nav-list > li > a::after, .drop-btn::after { display: none; }
+  .drop { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; padding: 0; display: none; background: var(--bg-alt); min-width: 0; }
+  .has-drop.open .drop { display: block; }
+  .has-drop:focus-within .drop { display: none; }
+  .has-drop.open:focus-within .drop { display: block; }
+  .drop a { padding: 12px 36px; }
+  .nav-drawer-foot { display: grid; gap: 10px; padding: 20px 22px 0; }
+  .nav-drawer-foot .btn { width: 100%; }
+
+  .footer-main { grid-template-columns: 1fr 1fr; }
+  .tech { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Tablets landscape / small laptops (1024) */
+@media (max-width: 1100px) {
+  .stats { grid-template-columns: repeat(3, 1fr); }
+  .stats .stat:nth-child(3) { border-right: 0; }
+  .stats .stat:nth-child(n+4) { border-top: 1px solid var(--line); }
+  .stats.four { grid-template-columns: repeat(2, 1fr); }
+  .stats.four .stat:nth-child(2n) { border-right: 0; }
+  .stats.four .stat:nth-child(3) { border-right: 1px solid var(--line); border-top: 1px solid var(--line); }
+  .stats.three { grid-template-columns: repeat(3, 1fr); }
+  .stats.three .stat:nth-child(n+4) { border-top: 0; }
+  .g4 { grid-template-columns: repeat(2, 1fr); }
+  .pillars { grid-template-columns: repeat(2, 1fr); }
+  .tiles { grid-template-columns: repeat(4, 1fr); }
+  .timeline { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Tablets portrait (768–820, iPad mini/air) */
+@media (max-width: 900px) {
+  :root { --header-h: 68px; }
+  .topbar .addr { display: none; }
+  .hero-grid, .split { grid-template-columns: 1fr; }
+  .split.rev > :first-child { order: 0; }
+  .hero-media { max-width: 620px; }
+  .g3 { grid-template-columns: repeat(2, 1fr); }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .step:nth-child(4n+1) { border-left: 1px solid var(--line); padding-left: 22px; }
+  .step:nth-child(2n+1) { border-left: 0; padding-left: 0; }
+  .steps.three { grid-template-columns: 1fr; }
+  .steps.three .step { border-left: 0 !important; padding-left: 0 !important; }
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .areas { grid-template-columns: repeat(2, 1fr); }
+  .split-media { aspect-ratio: 4 / 3; }
+}
+
+/* Large phones (430/414/393/390) */
+@media (max-width: 640px) {
+  :root { --header-h: 64px; }
+  body { font-size: 15.5px; padding-bottom: calc(66px + var(--safe-b)); }
+  .topbar .wrap { justify-content: center; }
+  .topbar .mail, .topbar .social { display: none; }
+  .brand-mark { width: 40px; height: 40px; font-size: 15px; }
+  .brand-name { font-size: 16px; }
+  .brand-sub { font-size: 9.5px; letter-spacing: .16em; }
+  .header-cta { padding: 0; width: 46px; justify-content: center; border-radius: 50%; }
+  .header-cta span { display: none; }
+  .site-header .wrap { gap: 10px; }
+  .g2, .g3, .g4 { grid-template-columns: 1fr; }
+  .stats, .stats.four, .stats.three { grid-template-columns: repeat(2, 1fr); }
+  .stats .stat { border-right: 1px solid var(--line) !important; border-top: 0 !important; border-bottom: 1px solid var(--line); }
+  .stats .stat:nth-child(2n) { border-right: 0 !important; }
+  .stats .stat:last-child:nth-child(odd) { grid-column: 1 / -1; border-right: 0 !important; }
+  .pillars { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .step, .step + .step { border-left: 0 !important; padding-left: 0 !important; padding-right: 0; }
+  .tech { grid-template-columns: 1fr; }
+  .timeline { grid-template-columns: 1fr 1fr; }
+  .areas { grid-template-columns: 1fr; }
+  .ticks.two { grid-template-columns: 1fr; }
+  .form { grid-template-columns: 1fr; }
+  .footer-main { grid-template-columns: 1fr; gap: 30px; padding: 54px 0 36px; }
+  .footer-bottom .wrap { flex-direction: column; }
+  .footer-bottom a { margin: 0 16px 0 0; }
+  .btn-row .btn { flex: 1 1 100%; }
+  .hero-media figure:last-child { margin-bottom: 24px; }
+  .sec-head { margin-bottom: 36px; }
+  .studio dl { grid-template-columns: 1fr; gap: 2px; }
+  .studio dd { margin-bottom: 10px; }
+
+  /* Floating bar becomes a full-width bottom bar */
+  .fab { left: 0; right: 0; bottom: 0; flex-direction: row; gap: 0; padding: 0 var(--safe-r) var(--safe-b) var(--safe-l); background: #fff; box-shadow: 0 -6px 20px rgba(0, 0, 0, .1); }
+  .fab a, .fab button { flex: 1; border-radius: 0; min-height: 58px; box-shadow: none; padding: 0 6px; font-size: 12.5px; }
+  .to-top { bottom: calc(76px + var(--safe-b)); left: auto; right: calc(14px + var(--safe-r)); }
+  .lightbox { padding-left: 12px; padding-right: 12px; }
+  .lb-prev, .lb-next { top: auto !important; bottom: calc(14px + var(--safe-b)); transform: none !important; }
+  .lb-prev { left: 30%; } .lb-next { right: 30%; }
+}
+
+/* Small phones (375/360) */
+@media (max-width: 400px) {
+  :root { --gutter: 16px; }
+  .brand-sub { display: none; }
+  .hero-media { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .gallery { grid-template-columns: 1fr; }
+  .tiles { gap: 10px; }
+  .tile span { font-size: 1.05rem; padding: 30px 12px 12px; }
+  .stat { padding: 22px 10px; }
+  .btn { padding: 0 18px; letter-spacing: .07em; }
+  .timeline { grid-template-columns: 1fr; }
+  .fab svg { display: none; }
+}
+
+/* iPhone SE / 320 */
+@media (max-width: 340px) {
+  :root { --gutter: 14px; }
+  .brand-mark { display: none; }
+  .brand-name { font-size: 15px; }
+  .topbar { font-size: 12px; }
+  .filter-bar button { padding: 0 14px; }
+  .fab a, .fab button { font-size: 11.5px; }
+  .tiles { grid-template-columns: 1fr 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  .topbar, .site-header, .fab, .to-top, .modal, .cta { display: none !important; }
+  body { padding: 0; }
+}

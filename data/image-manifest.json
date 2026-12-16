@@ -1,0 +1,916 @@
+{
+  "note": "No client image website was provided and the reference site's own photos are copyrighted, so every image is a free Unsplash photo chosen to match its service. Where no exact photo existed, the closest relevant image was used and marked 'closest:' in 'match'. Replace 'url' values with each customer's own photos for a production site.",
+  "categories": {
+    "weddings": [
+      {
+        "key": "w_bride_red",
+        "url": "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride in a red bridal saree with gold jewellery and mehndi",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1610173827043-9db50e0d8ef9)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "index.html",
+          "portfolio/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "w_canopy",
+        "url": "https://images.unsplash.com/photo-1587271636175-90d58cdad458?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple in traditional attire seated under a floral mandap during the wedding rituals",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1587271636175-90d58cdad458)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "about/index.html",
+          "index.html",
+          "portfolio/index.html",
+          "reels/index.html",
+          "services/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_couple_pose",
+        "url": "https://images.unsplash.com/photo-1722952934708-749c22eb2e58?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Indian bride and groom posing together on their wedding day",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1722952934708-749c22eb2e58)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "index.html",
+          "services/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_ritual",
+        "url": "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple performing a wedding ritual under a flower canopy",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1587271407850-8d438ca9fdf2)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html",
+          "reels/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_trad_couple",
+        "url": "https://images.unsplash.com/photo-1764286954620-28029fbae9b6?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride and groom in traditional Indian wedding attire",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1764286954620-28029fbae9b6)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "w_trad_couple2",
+        "url": "https://images.unsplash.com/photo-1769500810743-5e5dd4fd5848?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride and groom in traditional attire at the ceremony",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1769500810743-5e5dd4fd5848)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "about/index.html",
+          "films/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_bride_veil",
+        "url": "https://images.unsplash.com/photo-1600685890506-593fdf55949b?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride in red bridal attire with ornate gold jewellery and veil",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1600685890506-593fdf55949b)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_bride_saree",
+        "url": "https://images.unsplash.com/photo-1610047614301-13c63f00c032?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride in a red and gold silk saree",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1610047614301-13c63f00c032)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      },
+      {
+        "key": "w_bride_portrait",
+        "url": "https://images.unsplash.com/photo-1654764746225-e63f5e90facd?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Portrait of a bride in a red and gold bridal outfit",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1654764746225-e63f5e90facd)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "w_bride_portrait2",
+        "url": "https://images.unsplash.com/photo-1684868268327-7e5590bcfbd6?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Close portrait of a bride in red and gold",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1684868268327-7e5590bcfbd6)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "about/index.html"
+        ]
+      },
+      {
+        "key": "w_kiss",
+        "url": "https://images.unsplash.com/photo-1599462616558-2b75fd26a283?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Groom in a white sherwani with the bride in a red lehenga",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1599462616558-2b75fd26a283)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "portfolio/index.html",
+          "reels/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_florals",
+        "url": "https://images.unsplash.com/photo-1744804298565-a25360f791ec?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple embracing under floral wedding decorations",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1744804298565-a25360f791ec)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "w_hands",
+        "url": "https://images.unsplash.com/photo-1760080839561-6b1228ed2e60?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride and groom holding hands at the wedding",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1760080839561-6b1228ed2e60)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_canopy2",
+        "url": "https://images.unsplash.com/photo-1727430256509-0f897d6f4765?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple standing under a canopy of flowers",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1727430256509-0f897d6f4765)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_decor",
+        "url": "https://images.unsplash.com/photo-1783188223242-07c15cabbf18?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Traditional wedding attire set amid vibrant floral decor",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1783188223242-07c15cabbf18)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      },
+      {
+        "key": "w_henna",
+        "url": "https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple's hands with intricate mehndi designs",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "about/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_henna2",
+        "url": "https://images.unsplash.com/photo-1686865604150-43f95d61416c?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Close-up of a bride's hands with mehndi",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1686865604150-43f95d61416c)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "w_jewel",
+        "url": "https://images.unsplash.com/photo-1650873442159-65dda3860134?auto=format&fit=crop&q=80&w=2000",
+        "alt": "South Indian bridal necklace in gold",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1650873442159-65dda3860134)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "w_bride_window",
+        "url": "https://images.unsplash.com/photo-1769500809146-953b80aaa98e?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride in traditional attire standing between blue windows",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1769500809146-953b80aaa98e)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "w_bride_arms",
+        "url": "https://images.unsplash.com/photo-1769500811478-f7d0f896d1a2?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride in traditional Indian attire with arms outstretched",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1769500811478-f7d0f896d1a2)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      },
+      {
+        "key": "w_muslim",
+        "url": "https://images.unsplash.com/photo-1587271315307-eaebc181c749?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Bride in a red and gold floral hijab",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1587271315307-eaebc181c749)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html",
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_reception",
+        "url": "https://images.unsplash.com/photo-1772127822525-7eda37383b9f?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Elegant outdoor wedding reception with draped canopy",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1772127822525-7eda37383b9f)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_venue",
+        "url": "https://images.unsplash.com/photo-1772127822562-a898d9f5733c?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Outdoor wedding ceremony setup with seating",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1772127822562-a898d9f5733c)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "weddings/index.html"
+        ]
+      },
+      {
+        "key": "w_arch",
+        "url": "https://images.unsplash.com/photo-1772127822552-ce9ef537bdcf?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Decorated wedding arch with floral aisle",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1772127822552-ce9ef537bdcf)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      }
+    ],
+    "pre-wedding": [
+      {
+        "key": "p_river",
+        "url": "https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple in traditional attire on a rock by a river",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1630526720753-aa4e71acf67d)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html",
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "p_woods",
+        "url": "https://images.unsplash.com/photo-1735052712464-9d24b69be5f5?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple walking on a forest path for their pre-wedding shoot",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1735052712464-9d24b69be5f5)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "portfolio/index.html",
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "p_smile",
+        "url": "https://images.unsplash.com/photo-1779475559689-a19f9c339352?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Smiling Indian couple in traditional attire",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1779475559689-a19f9c339352)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "pre-wedding/index.html"
+        ]
+      },
+      {
+        "key": "p_boat",
+        "url": "https://images.unsplash.com/photo-1774814319627-6b105a4dbf03?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple sitting on a boat at sunset",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1774814319627-6b105a4dbf03)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html",
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "p_outdoor",
+        "url": "https://images.unsplash.com/photo-1774814328175-86c1ed4949e6?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Smiling couple posing outdoors in traditional attire",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1774814328175-86c1ed4949e6)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "pre-wedding/index.html"
+        ]
+      },
+      {
+        "key": "p_beach",
+        "url": "https://images.unsplash.com/photo-1615966650071-855b15f29ad1?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Silhouette of a couple dancing on a beach at golden hour",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1615966650071-855b15f29ad1)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html",
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "p_boat2",
+        "url": "https://images.unsplash.com/photo-1774814318501-b978efc6fb98?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple sitting together on a boat",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1774814318501-b978efc6fb98)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "pre-wedding/index.html"
+        ]
+      },
+      {
+        "key": "p_stairs",
+        "url": "https://images.unsplash.com/photo-1767790693955-bb886f16dce9?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple in traditional Indian attire walking down steps",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1767790693955-bb886f16dce9)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "portfolio/index.html",
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "p_sun",
+        "url": "https://images.unsplash.com/photo-1591969851586-adbbd4accf81?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Silhouette of a couple embracing against golden light over water",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1591969851586-adbbd4accf81)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "pre-wedding/index.html"
+        ]
+      },
+      {
+        "key": "p_golden",
+        "url": "https://images.unsplash.com/photo-1767790693205-c9f4df07a234?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple embracing outdoors during golden hour",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1767790693205-c9f4df07a234)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "p_forehead",
+        "url": "https://images.unsplash.com/photo-1490723186985-6d7672633c86?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Man kissing his partner's forehead in a candid moment",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1490723186985-6d7672633c86)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html",
+          "pre-wedding/index.html"
+        ]
+      }
+    ],
+    "engagement": [
+      {
+        "key": "e_rings",
+        "url": "https://images.unsplash.com/photo-1680491024206-7321f775d538?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Engagement rings held in a hand",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1680491024206-7321f775d538)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "e_ring_hand",
+        "url": "https://images.unsplash.com/photo-1542042161784-26ab9e041e89?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple holding hands showing an engagement ring",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1542042161784-26ab9e041e89)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "e_hands",
+        "url": "https://images.unsplash.com/photo-1654156577076-e0350ba86cc1?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Close-up of a couple holding hands at the engagement",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1654156577076-e0350ba86cc1)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "e_couple",
+        "url": "https://images.unsplash.com/photo-1740417265999-42c749fcbed3?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Couple holding hands standing side by side",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1740417265999-42c749fcbed3)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "index.html",
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "e_gold_ring",
+        "url": "https://images.unsplash.com/photo-1601120979673-b3f6f4c7d2ba?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Gold engagement ring on the bride's finger",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1601120979673-b3f6f4c7d2ba)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      }
+    ],
+    "baby-shower": [
+      {
+        "key": "b_green",
+        "url": "https://images.unsplash.com/photo-1568043625493-2b0633c7c491?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Expecting mother in a green dress holding her belly",
+        "match": "closest: maternity portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1568043625493-2b0633c7c491)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html",
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "b_belly",
+        "url": "https://images.unsplash.com/photo-1493101670003-a9c7db5858b2?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Expecting mother cradling her baby bump",
+        "match": "closest: maternity portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1493101670003-a9c7db5858b2)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "b_hug",
+        "url": "https://images.unsplash.com/photo-1663331336212-f2c7eeeedbfa?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Expecting couple sharing a warm hug",
+        "match": "closest: maternity couple",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1663331336212-f2c7eeeedbfa)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "b_baby_sign",
+        "url": "https://images.unsplash.com/photo-1768776183122-95c7d3adbf3e?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Illuminated BABY letters with balloons at a baby shower",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1768776183122-95c7d3adbf3e)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "b_hat",
+        "url": "https://images.unsplash.com/photo-1714509653844-64ba6767ce51?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Expecting mother in a green dress and hat",
+        "match": "closest: maternity portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1714509653844-64ba6767ce51)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      },
+      {
+        "key": "b_stomach",
+        "url": "https://images.unsplash.com/photo-1476785403083-39899341573d?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Mother-to-be holding her stomach in soft light",
+        "match": "closest: maternity portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1476785403083-39899341573d)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      }
+    ],
+    "birthday": [
+      {
+        "key": "bd_cake",
+        "url": "https://images.unsplash.com/photo-1562804698-732e972e46e4?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Birthday cake with lit candles",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1562804698-732e972e46e4)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "bd_hold_cake",
+        "url": "https://images.unsplash.com/photo-1639376710313-683c2d4d0104?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Woman holding a birthday cake with lit candles",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1639376710313-683c2d4d0104)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "bd_girl",
+        "url": "https://images.unsplash.com/photo-1597294150753-b6e790b68d1c?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Little girl in a yellow and red dress at her birthday",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1597294150753-b6e790b68d1c)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "bd_pool",
+        "url": "https://images.unsplash.com/photo-1601296353626-5d251d18772a?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Child at a first birthday cake-smash setup",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1601296353626-5d251d18772a)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "bd_balloons",
+        "url": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Colourful balloons at a birthday party",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1530103862676-de8c9debad1d)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html"
+        ]
+      },
+      {
+        "key": "bd_yellow",
+        "url": "https://images.unsplash.com/photo-1517398741578-fc1e1a3c6c1b?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Yellow balloon beside a birthday cake",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1517398741578-fc1e1a3c6c1b)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      },
+      {
+        "key": "bd_kid_smile",
+        "url": "https://images.unsplash.com/photo-1674278882093-3870ef98e826?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Young girl smiling at her birthday celebration",
+        "match": "closest: kids portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1674278882093-3870ef98e826)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "bd_boy",
+        "url": "https://images.unsplash.com/photo-1608764589882-975eecf78107?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Smiling boy in a yellow jacket",
+        "match": "closest: kids portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1608764589882-975eecf78107)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      }
+    ],
+    "puberty": [
+      {
+        "key": "h_sari_pose",
+        "url": "https://images.unsplash.com/photo-1727430228383-aa1fb59db8bf?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Young woman in a silk saree posing for a portrait",
+        "match": "closest: saree portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1727430228383-aa1fb59db8bf)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "h_flowers",
+        "url": "https://images.unsplash.com/photo-1769275061202-cf3ef67d7279?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Girl in a colourful saree reaching for yellow flowers",
+        "match": "closest: half-saree style portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1769275061202-cf3ef67d7279)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "h_green",
+        "url": "https://images.unsplash.com/photo-1679006831648-7c9ea12e5807?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Young woman in a green silk saree and jewellery",
+        "match": "closest: saree portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1679006831648-7c9ea12e5807)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "h_trees",
+        "url": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Young woman in a pink and orange saree with gold jewellery",
+        "match": "closest: saree portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1617627143750-d86bc21e42bb)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "films/index.html",
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "h_pattern",
+        "url": "https://images.unsplash.com/photo-1769275061721-bb6439d24ebc?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Young woman in a patterned saree outdoors",
+        "match": "closest: half-saree style portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1769275061721-bb6439d24ebc)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "portfolio/index.html"
+        ]
+      },
+      {
+        "key": "h_purple",
+        "url": "https://images.unsplash.com/photo-1641699862936-be9f49b1c38d?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Young woman in a purple and gold saree",
+        "match": "closest: saree portrait",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1641699862936-be9f49b1c38d)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "services/index.html"
+        ]
+      }
+    ],
+    "films": [
+      {
+        "key": "v_event",
+        "url": "https://images.unsplash.com/photo-1763280290224-1b7ed510a31e?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Videographer filming with professional equipment at an event",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1763280290224-1b7ed510a31e)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html"
+        ]
+      },
+      {
+        "key": "v_tripod",
+        "url": "https://images.unsplash.com/photo-1625690303837-654c9666d2d0?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Camera operator filming on a tripod in coloured light",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1625690303837-654c9666d2d0)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "about/index.html",
+          "index.html",
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      },
+      {
+        "key": "v_studio",
+        "url": "https://images.unsplash.com/photo-1781127445151-934bec1f4c75?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Operator using a professional video camera",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1781127445151-934bec1f4c75)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "v_hold",
+        "url": "https://images.unsplash.com/photo-1611784728558-6c7d9b409cdf?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Videographer holding a cinema camera",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1611784728558-6c7d9b409cdf)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "v_shoulder",
+        "url": "https://images.unsplash.com/photo-1596483941348-cb6d15e0fd60?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Filmmaker holding a video camera",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1596483941348-cb6d15e0fd60)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "v_silhouette",
+        "url": "https://images.unsplash.com/photo-1576280314550-773c50583407?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Silhouette of a photographer holding a camera",
+        "match": "closest: crew at work",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1576280314550-773c50583407)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      }
+    ],
+    "drone": [
+      {
+        "key": "d_sky",
+        "url": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Drone flying in the sky for aerial wedding coverage",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1473968512647-3e447244af8f)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "d_water",
+        "url": "https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Drone hovering near water",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1507582020474-9a35b7d455d9)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      }
+    ],
+    "albums": [
+      {
+        "key": "a_wedding",
+        "url": "https://images.unsplash.com/photo-1784722237780-bbe7b94f968d?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Person turning the pages of a wedding album",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1784722237780-bbe7b94f968d)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "a_open",
+        "url": "https://images.unsplash.com/photo-1528569937393-ee892b976859?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Hands opening a printed photo album",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1528569937393-ee892b976859)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "reels/index.html"
+        ]
+      }
+    ],
+    "temple": [
+      {
+        "key": "t_gopuram",
+        "url": "https://images.unsplash.com/photo-1759134334610-488eb3937c82?auto=format&fit=crop&q=80&w=2000",
+        "alt": "South Indian temple gopuram against a cloudy sky",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1759134334610-488eb3937c82)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "index.html",
+          "pre-wedding/index.html"
+        ]
+      },
+      {
+        "key": "t_people",
+        "url": "https://images.unsplash.com/photo-1578326526526-fd998049d297?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Devotees near a Tamil Nadu temple",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1578326526526-fd998049d297)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "enquiry/index.html"
+        ]
+      },
+      {
+        "key": "t_tower",
+        "url": "https://images.unsplash.com/photo-1679214803434-af50c2c92009?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Temple tower with sculpted figures",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1679214803434-af50c2c92009)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "pre-wedding/index.html"
+        ]
+      },
+      {
+        "key": "t_pillars",
+        "url": "https://images.unsplash.com/photo-1677935405218-2f5bbc997c66?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Long corridor of carved temple pillars",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1677935405218-2f5bbc997c66)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "pre-wedding/index.html",
+          "reels/index.html"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "key": "c_table",
+        "url": "https://images.unsplash.com/photo-1767070805821-60c701885151?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Long table set for a celebration",
+        "match": "closest: event decor",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1767070805821-60c701885151)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      }
+    ],
+    "gear": [
+      {
+        "key": "c_camera",
+        "url": "https://images.unsplash.com/photo-1581591524425-c7e0978865fc?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Professional DSLR camera",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1581591524425-c7e0978865fc)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": [
+          "services/index.html"
+        ]
+      },
+      {
+        "key": "c_lens",
+        "url": "https://images.unsplash.com/photo-1535540878298-a155c6d065ef?auto=format&fit=crop&q=80&w=2000",
+        "alt": "Close-up of a camera lens",
+        "match": "exact",
+        "source": "Unsplash CDN (images.unsplash.com/photo-1535540878298-a155c6d065ef)",
+        "license": "Unsplash License (free for commercial use, no attribution required)",
+        "usedOn": []
+      }
+    ]
+  }
+}

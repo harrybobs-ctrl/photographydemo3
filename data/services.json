@@ -1,0 +1,108 @@
+{
+  "services": [
+    {
+      "slug": "wedding-photography",
+      "name": "Wedding Photography",
+      "page": "weddings/",
+      "images": "weddings",
+      "summary": "Traditional, candid and portrait coverage of every ritual and relative.",
+      "related": [
+        "pre-wedding-photography",
+        "wedding-films"
+      ]
+    },
+    {
+      "slug": "pre-wedding-photography",
+      "name": "Pre-Wedding Photography",
+      "page": "pre-wedding/",
+      "images": "pre-wedding",
+      "summary": "Concept-led couple shoots: temple, heritage, nature, beach, urban and cinematic.",
+      "related": [
+        "reels",
+        "wedding-photography"
+      ]
+    },
+    {
+      "slug": "wedding-films",
+      "name": "Wedding Films",
+      "page": "films/",
+      "images": "films",
+      "summary": "Traditional videos, cinematic films, highlights and same-day edits.",
+      "related": [
+        "reels",
+        "wedding-photography"
+      ]
+    },
+    {
+      "slug": "reels",
+      "name": "Reels & Short Films",
+      "page": "reels/",
+      "images": "films",
+      "summary": "Vertical wedding and pre-wedding reels plus the Signature Cinematic Recreation.",
+      "related": [
+        "wedding-films",
+        "pre-wedding-photography"
+      ]
+    },
+    {
+      "slug": "engagement",
+      "name": "Engagement",
+      "page": "portfolio/#engagement",
+      "images": "engagement",
+      "summary": "Nichayathartham and ring ceremony coverage.",
+      "related": [
+        "wedding-photography"
+      ]
+    },
+    {
+      "slug": "baby-shower",
+      "name": "Baby Shower",
+      "page": "portfolio/#baby-shower",
+      "images": "baby-shower",
+      "summary": "Valaikappu and seemantham photography and films.",
+      "related": [
+        "birthday"
+      ]
+    },
+    {
+      "slug": "birthday",
+      "name": "Birthday",
+      "page": "portfolio/#birthday",
+      "images": "birthday",
+      "summary": "First birthdays, naming ceremonies and family birthdays.",
+      "related": [
+        "baby-shower"
+      ]
+    },
+    {
+      "slug": "puberty",
+      "name": "Puberty / Half-Saree Function",
+      "page": "portfolio/#puberty",
+      "images": "puberty",
+      "summary": "Manjal neerattu vizha and half-saree ceremony coverage.",
+      "related": [
+        "birthday"
+      ]
+    },
+    {
+      "slug": "drone",
+      "name": "Drone Photography & Film",
+      "page": "services/#core",
+      "images": "drone",
+      "summary": "Aerial coverage where permitted.",
+      "related": [
+        "wedding-films"
+      ]
+    },
+    {
+      "slug": "albums",
+      "name": "Albums & Prints",
+      "page": "services/",
+      "images": "albums",
+      "summary": "Premium albums, prints, mini books and digital delivery.",
+      "related": [
+        "wedding-photography"
+      ]
+    }
+  ]
+}
