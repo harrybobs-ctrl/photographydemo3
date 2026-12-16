@@ -2,7 +2,7 @@
  * CENTRAL CONFIGURATION — one entry per customer (tenant).
  *
  * Each customer gets a unique demo link:
- *   https://USERNAME.github.io/REPOSITORY-NAME/?c=<slug>
+ *   https://harrybobs-ctrl.github.io/photographydemo3/?c=<slug>
  *
  * The slug is the key of the entry below. When a visitor opens that link,
  * every page reads this file and fills in the business name, phone,
@@ -18,7 +18,7 @@ window.SITE_CONFIG = {
   defaultTenant: "demo-chennai",
 
   /* Your own canonical domain for SEO tags (no trailing slash). */
-  siteUrl: "https://USERNAME.github.io/REPOSITORY-NAME",
+  siteUrl: "https://harrybobs-ctrl.github.io/photographydemo3",
 
   /* Optional: put a password-free "?c=" link list on the 404 page */
   showTenantListOn404: false,
